@@ -1,4 +1,3 @@
-# QA Readme — How to Test Items Marked **In Review**
 
 This guide shows developers exactly how to set up repositories, pull the latest code, start the local stack, deploy the latest updates, and verify the changes.
 
