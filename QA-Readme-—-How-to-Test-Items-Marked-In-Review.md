@@ -18,7 +18,7 @@ Clone the repositories into `C:\projects\typerefinery-ai\`:
 
 ```powershell
 # A) typerefinery-websight
-git clone https://github.com/typerefinery-ai/typerefinery-websight.git
+git clone https://github.com/typerefinery-ai/typerefinery-websight.git --recursive
 
 # B) widget-graph-viz
 git clone https://github.com/typerefinery-ai/widget-graph-viz.git
@@ -54,6 +54,8 @@ git remote -v
 cd C:\projects\typerefinery-ai\typerefinery-websight
 git fetch origin
 git checkout develop
+git pull origin develop
+# if you have made changes
 git pull --rebase origin develop
 git submodule update --init --recursive
 ```
@@ -63,6 +65,8 @@ git submodule update --init --recursive
 cd C:\projects\typerefinery-ai\widget-graph-viz
 git fetch origin
 git checkout main
+git pull origin develop
+# if you have made changes
 git pull --rebase origin main
 git submodule update --init --recursive
 ```
@@ -72,6 +76,8 @@ git submodule update --init --recursive
 cd C:\projects\typerefinery-ai\typerefinery
 git fetch origin
 git checkout master
+git pull origin develop
+# if you have made changes
 git pull --rebase origin master
 git submodule update --init --recursive
 ```
